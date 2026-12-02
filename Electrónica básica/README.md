@@ -11,7 +11,7 @@
 ### PTC
 
 ### LDR
-Hemos hecho una medición de un LDR tanto en la ventana, donde hay luz ambiental y en  una esquina de la clase donde no hay tanta luz y es mas oscuro. Las mediciones han sido: 890Ω en la ventana con luz ambiental; y 6730Ω en la esquina de la clase que es más oscura
+Hemos hecho una medición de un LDR tanto en la ventana, donde hay luz ambiental y en  una esquina de la clase donde no hay tanta luz y es mas oscuro. Las mediciones han sido: 890Ω en la ventana con luz ambiental; y 6730Ω en la esquina de la clase que es más oscura.
 ## Condensadores
 
 ## Diodos
@@ -29,5 +29,5 @@ El cálculo para resolver esta actividad es el siguiente:
 
 220Ω=(Vfuente-2V)/0'015A ; 220Ω*0'015A+2V=Vfuente ; 5,3=Vfuente
 ## Transistores
-valor que me ha medido 830 y 831.
+valor que me ha medido 832. en NPN en emisorC colectorB baseE
 ## Relés
