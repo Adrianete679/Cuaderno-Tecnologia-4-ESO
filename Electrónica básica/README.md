@@ -11,7 +11,8 @@
 ### PTC
 
 ### LDR
-
+890 con luz
+6730 sin luz
 ## Condensadores
 
 ## Diodos
