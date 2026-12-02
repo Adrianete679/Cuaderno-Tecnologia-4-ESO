@@ -11,8 +11,7 @@
 ### PTC
 
 ### LDR
-890 con luz
-6730 sin luz
+Hemos hecho una medición de un LDR tanto en la ventana, donde hay luz ambiental y en  una esquina de la clase donde no hay tanta luz y es mas oscuro. Las mediciones han sido: 890Ω en la ventana con luz ambiental; y 6730Ω en la esquina de la clase que es más oscura
 ## Condensadores
 
 ## Diodos
