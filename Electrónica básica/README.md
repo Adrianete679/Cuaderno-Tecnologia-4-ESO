@@ -15,6 +15,8 @@ Hemos hecho una medición de un LDR tanto en la ventana, donde hay luz ambiental
 ## Condensadores
 
 ## Diodos
+
+## LED
 EL profesor nos puso un reto/actividad, que consistía en calcular el voltaje de la fuente de alimentación necesario para poder hacer funcionar un Diodo LED. A cada uno le dio un LED distinto, a mí me tocó el LED amarillo, cuyo voltaje es de 2V y su intensidad se 0,015 mA(miliamperios), lo equivalente a 15 A(amperios). Este LED está conectado a una resistencia de 220 ohmios con una tolerancia de ±5%.
 
 El cálculo para resolver esta actividad es el siguiente:
@@ -26,9 +28,6 @@ El cálculo para resolver esta actividad es el siguiente:
 `220Ω=(Vfuente-2V)/0'015A`
 
 220Ω=(Vfuente-2V)/0'015A ; 220Ω*0'015A+2V=Vfuente ; 5,3=Vfuente
-
-## LED
-
 ## Transistores
 valor que me ha medido 830 y 831.
 ## Relés
