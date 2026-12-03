@@ -29,5 +29,7 @@ El cálculo para resolver esta actividad es el siguiente:
 
 220Ω=(Vfuente-2V)/0'015A ; 220Ω*0'015A+2V=Vfuente ; 5,3=Vfuente
 ## Transistores
-valor que me ha medido 832. en NPN en emisorC colectorB baseE
+<img width="118" height="193" alt="image" src="https://github.com/user-attachments/assets/1a627221-254f-4679-b525-d99daf634b8a" />
+
+Valor que me ha medido 845. en NPN(No penetra) en emisorC colectorB baseE
 ## Relés
