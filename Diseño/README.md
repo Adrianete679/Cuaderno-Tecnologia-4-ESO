@@ -29,11 +29,16 @@ Aquí arriba, podemos ver el mapa con el que utilizaremos para este proyecto. Co
 Mi idea principal era colgar/atornillar el mapa en el lugar donde se proyectan las imágenes y los vídeos, pero como entorpecería a la hora de proyectar, pues he pensado que delante de el mapa, se podría poner una pantalla blanca que se pueda abrir y cerrar para que se pueda proyectar tranquilamente sin necesidad de que se vea el mapa en mitad de la proyección. Pero los aspectos negativos que le veo a esta idea son varios: 1. Tendría que mirar para arriba para verlo y te puedes hacer daño en el cuello, a no ser que te subas a la parte de arriba; 2. Va a salir algo caro ya que habría que utiizar un andamio; 3. Si lo atornillas a la pared puedes dañar la estructura del edificio, y si lo cuelgas se pueden romper las cuerdas o hacer que se hunda el techo; 4. Si algún componente o cualquier cosa se rompe, es muy difícil poder coger el mapa y cambiar el elemento.
 | `Cosas Positivas` | `Cosas Negativas` |
 | --- | --- |
-| Se aprovecharía un espacio que ya está destinado a mostrar imágenes y vídeos. | Habría que colocar una pantalla blanca delante del mapa para que no interfiera con las proyecciones.|
+| El mapa estaría colocado en un lugar bastante visible para todas las personas. | Habría que mirar hacia arriba para verlo, lo que podría provocar molestias o dolor de cuello. |
+| Se podría aprovechar el mismo espacio donde ya se proyectan las imágenes y los vídeos. | Para que el mapa no entorpezca las proyecciones, habría que colocar una pantalla blanca delante que se pueda abrir y cerrar. |
+| Cuando no se estuviesen proyectando imágenes o vídeos, el mapa estaría a la vista de todo el mundo. | Para instalar el mapa en esa zona habría que utilizar un andamio, lo que podría salir bastante caro. |
+| El mapa estaría colocado en una zona alta, por lo que sería más difícil que alguien lo tocase o dañase. | Si algún componente se rompe, sería bastante complicado acceder al mapa para poder cambiarlo o arreglarlo. |
+| Se podría dejar el mapa bien sujeto para evitar que se mueva o se caiga. | Si se atornilla a la pared, se podría dañar la estructura del edificio y, si se cuelga, se podrían romper las cuerdas o hacer que se hunda el techo. |
 
 ## Idea secundaria. HACER UNA TABLA CON LAS COSASPOSITIVAS Y LAS COSAS NEGATIVAS
 Mi idea secundaria era atornillar un tablón a la pared de detrás del ascensor, cuyo marco se acomode a la silueta del mapa. También había pensado en que tuviese un cristal de metacrilato, permitiendo ver el mapa con claridad sin que se pueda tocar ni que esté expuesto al aire lo que puede causar que se desgate. Y, obviamente que ese cristal tenga o bien un candado que se cierre con llave, o simplemente que esté encajado por si de casualidad hay que acceder al mapa para cambiar o arreglar algo. El punto malo que le veo es que en el lugar elegido hay un cuadro muy grande y para poder moverlo hacia arriba, habría que utilizar andamios lo que puede salir un poco caro, además de que si de casualidad pasa algo en la pared se podría dañar o le podría pasar algo al ascensor ya que está justo detrás.
 | `Cosas Positivas` | `Cosas Negativas` |
+| --- || --- |
 | 
 
 # Diseño del montaje compartidas
