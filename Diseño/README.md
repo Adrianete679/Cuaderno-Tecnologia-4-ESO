@@ -39,7 +39,12 @@ Mi idea principal era colgar/atornillar el mapa en el lugar donde se proyectan l
 Mi idea secundaria era atornillar un tablón a la pared de detrás del ascensor, cuyo marco se acomode a la silueta del mapa. También había pensado en que tuviese un cristal de metacrilato, permitiendo ver el mapa con claridad sin que se pueda tocar ni que esté expuesto al aire lo que puede causar que se desgate. Y, obviamente que ese cristal tenga o bien un candado que se cierre con llave, o simplemente que esté encajado por si de casualidad hay que acceder al mapa para cambiar o arreglar algo. El punto malo que le veo es que en el lugar elegido hay un cuadro muy grande y para poder moverlo hacia arriba, habría que utilizar andamios lo que puede salir un poco caro, además de que si de casualidad pasa algo en la pared se podría dañar o le podría pasar algo al ascensor ya que está justo detrás.
 | `Cosas Positivas` | `Cosas Negativas` |
 | --- || --- |
-| 
+| El mapa estaría colocado en un lugar fijo y se podría aprovechar la pared de detrás del ascensor. | En el lugar elegido hay un cuadro bastante grande y, para poder moverlo hacia arriba, habría que utilizar andamios, lo que podría salir un poco caro. |
+| Se podría hacer un marco que se acomodase a la silueta del mapa, haciendo que quedase mejor colocado y más ordenado. | Habría que fabricar el marco a medida, lo que podría aumentar el coste de la instalación. |
+| Se podría poner un cristal de metacrilato para que el mapa se pudiese ver con claridad sin que nadie pudiese tocarlo. | Habría que tener en cuenta que el cristal se pudiese abrir fácilmente para acceder al mapa cuando fuese necesario. |
+| El cristal protegería el mapa del aire y del polvo, evitando que se desgastase tan rápido. | 	Si algún componente se rompe, habría que abrir el cristal para poder cambiarlo o arreglarlo. |
+| El cristal podría tener un candado con llave o simplemente estar encajado, para poder acceder al mapa cuando se necesitase. | Si se utiliza un candado, habría que guardar bien la llave para no tener problemas a la hora de abrirlo. |
+| El mapa estaría protegido y no estaría tan expuesto a posibles daños. | Al atornillar el tablón a la pared, se podría dañar su estructura o, si ocurre algún problema durante la instalación, podría verse afectada la zona del ascensor, ya que está justo detrás. |
 
 # Diseño del montaje compartidas
 Nuestro profesor Antonio nos dijo en clase que hiciésemos parejas 
