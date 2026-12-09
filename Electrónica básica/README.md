@@ -1,6 +1,9 @@
 <p align="center">
 <img width="738" height="294" alt="image" src="https://github.com/user-attachments/assets/d53cb0cd-3d6a-4684-9b61-2795d2621ed9" />
+
+<p align="center">
 Walther Curo De La Cruz-Dominio Público
+</p>
 
 ## Resistencias Fijas
 Las resistencias fijas son elementos electrónicos que sirven para controlar la cantidad de corriente eléctrica que pasa por un circuito. Su característica principal es que tienen un valor de resistencia que siempre es el mismo y no se puede modificar. Cuando la corriente pasa por ellas, parte de la energía se convierte en calor y también se produce una bajada de tensión. Si queremos cambiar el valor de una resistencia, tenemos que utilizar las resistencias variables, que veremos más adelante.
