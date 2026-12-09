@@ -27,7 +27,14 @@ Estas resistencias no tienen polaridad, por lo que podemos colocarlas en cualqui
 Su unidad de medida son los ohmios (Ω), que indican la resistencia que ofrece un componente al paso de la corriente. Para saber el valor de cada resistencia tenemos que mirar las bandas de colores que tiene dibujadas. Cada color corresponde a un número o una cantidad diferente.
 Para poder identificar los valores existe una tabla con todos los colores y sus respectivos números. También aparece la tolerancia, que explicaré más adelante. Podemos verla en la siguiente imagen:
 
-(Aquí irían las imágenes)
+<p align="center">
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/98798901-700b-4ce4-a619-4f5797bba6f6" />
+</p>
+
+<p align="center">
+Alejandro Reyes Delgado-Dominio Público
+</p>
+
 
 Normalmente, las resistencias fijas tienen cuatro bandas de colores, aunque algunas pueden tener cinco. Cada una tiene una función distinta:
 · 1.ª banda: Indica el primer número del valor de la resistencia.
