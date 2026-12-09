@@ -85,13 +85,13 @@ EL profesor nos puso un reto/actividad, que consistía en calcular el voltaje de
 
 El cálculo para resolver esta actividad es el siguiente:
 
-`Resistencia=(Voltajefuente-VoltajeLED)/IntensidadLED`
+*Resistencia=(Voltajefuente-VoltajeLED)/IntensidadLED*
 
-`Si reemplazamos los valores, la operación quedaría tal que así:`
+Si reemplazamos los valores, la operación quedaría tal que así:
 
-`220Ω=(Vfuente-2V)/0'015A`
+*220Ω=(Vfuente-2V)/0'015A*
 
-220Ω=(Vfuente-2V)/0'015A ; 220Ω*0'015A+2V=Vfuente ; 5,3=Vfuente
+`220Ω=(Vfuente-2V)/0'015A ; 220Ω*0'015A+2V=Vfuente ; 5,3=Vfuente`
 ## Transistores
 Un transistor es un
 
