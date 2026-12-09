@@ -100,7 +100,7 @@ Cuando giramos el eje o movemos la palanca, el cursor se desplaza por la pista r
 Aunque los dos tramos tengan valores diferentes, si sumamos sus resistencias siempre obtendremos el valor total del potenciómetro, ya que este no cambia, solo se modifica la proporción de cada parte.
 Los potenciómetros se utilizan principalmente para controlar el volumen y el tono de los equipos de música. También sirven para modificar valores en placas electrónicas como Arduino o ESP32 y para ajustar o calibrar algunos aparatos electrónicos que utilizamos habitualmente.
 
-Debajo podemos ver una imagen de un potenciómetro, parecido a los que tenemos en el instituto, junto con su símbolo eléctrico, que es el que se utiliza para representarlo en los esquemas de los circuitos:
+Debajo podemos ver una imagen de un potenciómetro, este es uno de los que tenemos en el instituto, junto con su símbolo eléctrico, que es el que se utiliza para representarlo en los esquemas de los circuitos:
 
 
 
