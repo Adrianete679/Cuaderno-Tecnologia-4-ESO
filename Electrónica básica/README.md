@@ -10,7 +10,15 @@ Las resistencias fijas son elementos electrónicos que sirven para controlar la 
 En su interior tienen una pequeña parte de cerámica que está cubierta por un material que dificulta el paso de la electricidad, como el carbono o algunos metales. Este material está unido a dos patillas, que son las que utilizamos para conectarla al circuito. Por fuera llevan una capa protectora de pintura o resina.
 Debajo podemos ver cómo es una resistencia fija. Tiene dos patillas y varias líneas de colores que sirven para saber su valor. También podemos observar el símbolo que se utiliza para representarla en los esquemas eléctricos.
 
-(Aquí irían las imágenes)
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/0cf88c9a-2dfe-4af8-8d72-0fa4103cc3aa" />
+
+Domo electra-Dominio Público
+
+También podemos observar el símbolo que se utiliza para representarla en los esquemas eléctricos:
+
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/776c935e-c5d5-40b2-9c31-f3c8a5032e35" />
+
+Lorenzo Manuel Latorre Martínez-Dominio Público
 
 Estas resistencias no tienen polaridad, por lo que podemos colocarlas en cualquier sentido. Es decir, no importa qué patilla conectemos al positivo o al negativo, ya que funcionarán igualmente.
 Su unidad de medida son los ohmios (Ω), que indican la resistencia que ofrece un componente al paso de la corriente. Para saber el valor de cada resistencia tenemos que mirar las bandas de colores que tiene dibujadas. Cada color corresponde a un número o una cantidad diferente.
