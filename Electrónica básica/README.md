@@ -106,10 +106,39 @@ Debajo podemos ver una imagen de un potenciómetro, este es uno de los que tenem
 
 Microlog-Dominio Público
 
-
 ### NTC
+Las resistencias NTC son un tipo de resistencia variable cuyo valor cambia dependiendo de la temperatura. Su principal característica es que, cuanto más aumenta la temperatura, menor es su resistencia. Por el contrario, cuando se enfrían, su resistencia aumenta. Tienen dos patillas y no cuentan con polaridad, por lo que se pueden conectar en cualquier sentido.
+Están fabricadas con materiales semiconductores de tipo cerámico, que contienen diferentes óxidos metálicos, como níquel, manganeso, cobalto, hierro o cobre.
+Su funcionamiento se basa en cómo afecta la temperatura a estos materiales. Cuando están frías, tienen pocos electrones libres que puedan transportar electricidad, por lo que su resistencia es bastante alta. Sin embargo, cuando aumenta la temperatura, la energía del calor permite que más electrones puedan moverse, haciendo que la corriente pase con mayor facilidad. Por este motivo, su resistencia disminuye bastante a medida que se calientan.
+Estas resistencias tienen varios usos, aunque principalmente se utilizan para medir la temperatura, controlar la corriente eléctrica al encender algunos aparatos y compensar los cambios de temperatura dentro de determinados circuitos.
+En este caso, no llegamos a realizar ninguna práctica con las resistencias NTC, ya que durante las clases nos centramos más en otros componentes que sí pudimos probar y medir.
+
+A continuación podemos observar una imagen de una resistencia NTC y su símbolo eléctrico, que sirve para identificarla cuando aparece representada en un circuito:
+
+<img width="100" height="400" alt="image" src="https://github.com/user-attachments/assets/46854fd6-116a-4ee2-ba01-b4466d8a40b4" />
+
+Adrián Ordóñez Hernández-Dominio Público
+
+Podemos encontrar diferentes modelos de resistencias NTC, que se clasifican principalmente según su forma y el uso que tienen:
+
+- Según su forma y encapsulado: Pueden tener forma de disco, de pequeña perla recubierta de vidrio, ser de montaje superficial o estar protegidas dentro de una cubierta metálica o de plástico. También existen modelos que llevan un terminal con forma de ojal.
+
+-Según su función: Se pueden utilizar para medir la temperatura o para limitar la corriente eléctrica, especialmente al encender ciertos dispositivos.
+
+Las resistencias NTC tienen aplicaciones en muchos aparatos que utilizamos habitualmente y también en diferentes sectores. Algunos ejemplos son:
+
+- Impresoras 3D: Se utilizan para controlar la temperatura del extrusor y de la base donde se imprime, evitando que se calienten demasiado o que no alcancen la temperatura necesaria.
+
+- Dispositivos electrónicos y baterías: Ayudan a controlar la temperatura durante la carga de las baterías y a proteger las fuentes de alimentación.
+
+- Electrodomésticos y climatización: Se encuentran en aparatos como calderas, termos, frigoríficos, aires acondicionados, cafeteras y lavadoras.
+
+- Automóviles: Se utilizan para controlar la temperatura del motor y ayudar al funcionamiento del climatizador automático.
+
+- Medicina e industria: También aparecen en termómetros digitales y en algunos circuitos industriales, donde sirven para controlar la temperatura y compensar sus cambios.
 
 ### PTC
+
 
 ### LDR
 Una LDR, también llamada fotorresistencia, es un componente electrónico que cambia su resistencia dependiendo de la cantidad de luz que recibe. Su funcionamiento es bastante sencillo: cuando recibe mucha luz, su resistencia baja, mientras que cuando hay poca luz o está en un sitio oscuro, su resistencia aumenta.
