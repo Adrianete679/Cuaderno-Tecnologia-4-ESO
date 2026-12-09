@@ -94,6 +94,15 @@ Por otro lado, los divisores de tensión se consiguen conectando varias resisten
 ## Resistencias Variables (potenciómetros, NTC, PTC y LDR).
 Las resistencias variables, como su propio nombre indica, son componentes electrónicos cuyo valor de resistencia se puede modificar. Dependiendo del tipo que sean, pueden cambiar su resistencia de distintas maneras, ya sea manualmente o por algún factor externo. Existen varios tipos y cada uno funciona de una forma diferente. A continuación, veremos cuáles son:
 ### Potenciómetro
+Un potenciómetro es un tipo de resistencia variable que tiene tres terminales y permite cambiar su resistencia manualmente. Para hacerlo, podemos girar una pequeña rueda o eje, o mover una palanca, dependiendo del modelo.
+Por dentro tiene una pista de material resistivo, parecida a la que hemos visto en las resistencias fijas. Los dos extremos de esta pista están conectados a los terminales 1 y 3, por lo que entre ellos siempre hay un valor de resistencia constante. El tercer terminal, que es el número 2, está conectado a una pieza metálica móvil llamada cursor.
+Cuando giramos el eje o movemos la palanca, el cursor se desplaza por la pista resistiva y divide la resistencia en dos partes. De esta manera, una parte va disminuyendo su resistencia mientras que la otra va aumentando. Cuanto más cerca esté el cursor de uno de los extremos, menor será la resistencia de ese tramo y mayor la del otro.
+Aunque los dos tramos tengan valores diferentes, si sumamos sus resistencias siempre obtendremos el valor total del potenciómetro, ya que este no cambia, solo se modifica la proporción de cada parte.
+Los potenciómetros se utilizan principalmente para controlar el volumen y el tono de los equipos de música. También sirven para modificar valores en placas electrónicas como Arduino o ESP32 y para ajustar o calibrar algunos aparatos electrónicos que utilizamos habitualmente.
+
+Debajo podemos ver una imagen de un potenciómetro, parecido a los que tenemos en el instituto, junto con su símbolo eléctrico, que es el que se utiliza para representarlo en los esquemas de los circuitos:
+
+
 
 ### NTC
 
