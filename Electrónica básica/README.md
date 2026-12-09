@@ -112,7 +112,44 @@ Microlog-Dominio Público
 ### PTC
 
 ### LDR
-Hemos hecho una medición de un LDR tanto en la ventana, donde hay luz ambiental y en  una esquina de la clase donde no hay tanta luz y es mas oscuro. Las mediciones han sido: 890Ω en la ventana; y 6730Ω en la esquina de la clase que es más oscura.
+Una LDR, también llamada fotorresistencia, es un componente electrónico que cambia su resistencia dependiendo de la cantidad de luz que recibe. Su funcionamiento es bastante sencillo: cuando recibe mucha luz, su resistencia baja, mientras que cuando hay poca luz o está en un sitio oscuro, su resistencia aumenta.
+Por dentro está formada por un material semiconductor, normalmente sulfuro de cadmio o seleniuro de cadmio, colocado sobre una base de cerámica aislante. Este material está protegido por una cubierta transparente que permite que la luz llegue hasta él.
+Su funcionamiento se basa en que la luz libera electrones del material semiconductor, haciendo que la corriente eléctrica pueda pasar con más facilidad. Por eso, cuando recibe mucha luz, su resistencia disminuye. En cambio, cuando está en un lugar oscuro, hay menos electrones libres y la resistencia aumenta.
+Tiene dos patillas y no posee polaridad, por lo que podemos conectarla en cualquiera de los dos sentidos, sin importar cuál pongamos en el positivo o en el negativo.
+Las LDR se utilizan principalmente para detectar los cambios de luz. Por ejemplo, sirven para distinguir si es de día o de noche, encender luces automáticamente cuando empieza a oscurecer o detectar si algún objeto está tapando la luz que recibe el sensor.
+Debajo podemos ver una imagen de una LDR y su símbolo eléctrico, que es el que se utiliza para representarla en los circuitos:
+
+<img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/b2ec5d95-bf76-47a5-8df7-f458d1458bb0" />
+
+Microlog-Dominio Público
+
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/1befdbfd-6a50-4dcc-a404-b826ba38d2f0" />
+
+Lorenzo Manuel Latorre Martínez-Dominio Público
+
+En clase realizamos una práctica para comprobar cómo cambiaba el valor de resistencia de una LDR dependiendo de la luz que recibía. Para ello, utilizamos un polímetro y medimos su resistencia en dos lugares diferentes: primero con la iluminación normal del aula y después en la esquina de la clase, que es una zona más oscura.
+En mi caso, con la luz ambiental de la clase, el resultado fue de 890 Ω. Después, al llevarla a la esquina más oscura del aula, el valor aumentó hasta los 6730 Ω.
+Esto demuestra lo que hemos explicado anteriormente, ya que cuando la LDR recibe más luz su resistencia disminuye, mientras que cuando está en un lugar con menos iluminación, su resistencia aumenta. Como podemos observar, la diferencia entre las dos mediciones es bastante grande, por lo que pudimos comprobar su funcionamiento de una forma práctica.
+Las LDR tienen bastantes aplicaciones en diferentes aparatos y sistemas. Algunas de las más comunes son:
+
+- Alumbrado público y doméstico: Sirven para encender las luces automáticamente cuando empieza a anochecer.
+
+- Regulación del brillo: Pueden utilizarse para ajustar la luminosidad de algunos dispositivos según la luz que haya alrededor.
+
+- Sistemas de seguridad y conteo: Permiten detectar el paso de personas u objetos cuando interrumpen un haz de luz.
+
+- Robots seguidores de luz: Se utilizan para que los robots puedan detectar la dirección de la luz y moverse hacia ella.
+
+- Otros usos: También se encuentran en medidores de luz sencillos y en sistemas automáticos para controlar persianas y toldos.
+
+Existen diferentes tipos de LDR, que podemos clasificar dependiendo de sus características:
+
+- Según el material: Pueden estar fabricadas con sulfuro de cadmio, seleniuro de cadmio y otros materiales como el sulfuro o seleniuro de plomo. También existen modelos que no utilizan cadmio y son menos perjudiciales para el medioambiente.
+
+- Según su encapsulado: Algunas están cubiertas con resina transparente, como la resina epoxi, mientras que otras tienen una protección hermética para evitar que se dañen.
+
+- Según su tamaño y resistencia: Podemos encontrar distintos tamaños y modelos, cada uno con unos valores de resistencia diferentes dependiendo del uso que se les vaya a dar.
+
 ## Condensadores
 
 
