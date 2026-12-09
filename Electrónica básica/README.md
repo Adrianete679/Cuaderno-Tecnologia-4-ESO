@@ -48,7 +48,7 @@ Normalmente, las resistencias fijas tienen cuatro bandas de colores, aunque algu
 · 5.ª banda: Solo aparece cuando la resistencia tiene cinco bandas y sirve para indicar la tolerancia.
 
 Después de que Antonio nos explicara todo esto, nos dio una resistencia a cada uno para que calculáramos su valor y después comprobáramos si cumplía con su tolerancia.
-La resistencia que me tocó tenía las siguientes bandas de colores: ROJO - ROJO - MARRÓN - DORADO.
+La resistencia que me tocó tenía las siguientes bandas de colores: *`ROJO - ROJO - MARRÓN - DORADO`*
 Para averiguar su valor tenemos que utilizar la tabla de colores. La primera banda es roja y corresponde al número 2. La segunda también es roja, por lo que representa otro 2. La tercera es marrón, que indica que tenemos que multiplicar por 10. Por último, la cuarta banda es dorada y nos indica que la tolerancia es del ±5%.
 Por lo tanto, el valor de la resistencia debería ser de 220 Ω.
 Después de calcularlo, utilicé el polímetro para medirla y el resultado fue de 218 Ω. Para saber si ese resultado es correcto, tenemos que calcular cuánto es el 5% de 220. La operación que hay que hacer es la siguiente:
