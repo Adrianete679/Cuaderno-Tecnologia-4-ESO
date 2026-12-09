@@ -102,6 +102,8 @@ Los potenciómetros se utilizan principalmente para controlar el volumen y el to
 
 Debajo podemos ver una imagen de un potenciómetro, este es uno de los que tenemos en el instituto, junto con su símbolo eléctrico, que es el que se utiliza para representarlo en los esquemas de los circuitos:
 
+<img width="250" height="300" alt="image" src="https://github.com/user-attachments/assets/6daec0e6-49cb-4440-a1ef-88049e31e295" />
+Microlog-Dominio Público
 
 
 ### NTC
