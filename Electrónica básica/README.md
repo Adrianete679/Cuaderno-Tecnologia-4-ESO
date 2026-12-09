@@ -37,3 +37,5 @@ Un transistor es un
 
 Código BC239;C8945. Con una ganancia de 845. Su distribución es NPN(No penetra) con colectorC emisorE baseB
 ## Relés
+<img width="1512" height="435" alt="image" src="https://github.com/user-attachments/assets/c7d2b9c1-fd34-41ed-825b-1635a86bd3ef" />
+
