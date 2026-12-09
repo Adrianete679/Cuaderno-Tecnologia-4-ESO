@@ -9,7 +9,7 @@ Walther Curo De La Cruz-Dominio Público
 ## Resistencias Fijas
 Las resistencias fijas son elementos electrónicos que sirven para controlar la cantidad de corriente eléctrica que pasa por un circuito. Su característica principal es que tienen un valor de resistencia que siempre es el mismo y no se puede modificar. Cuando la corriente pasa por ellas, parte de la energía se convierte en calor y también se produce una bajada de tensión. Si queremos cambiar el valor de una resistencia, tenemos que utilizar las resistencias variables, que veremos más adelante.
 En su interior tienen una pequeña parte de cerámica que está cubierta por un material que dificulta el paso de la electricidad, como el carbono o algunos metales. Este material está unido a dos patillas, que son las que utilizamos para conectarla al circuito. Por fuera llevan una capa protectora de pintura o resina.
-Debajo podemos ver cómo es una resistencia fija. Tiene dos patillas y varias líneas de colores que sirven para saber su valor. También podemos observar el símbolo que se utiliza para representarla en los esquemas eléctricos.
+Debajo podemos ver cómo es una resistencia fija. Tiene dos patillas y varias líneas de colores que sirven para saber su valor.
 
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/0cf88c9a-2dfe-4af8-8d72-0fa4103cc3aa" />
 
@@ -50,15 +50,20 @@ Normalmente, las resistencias fijas tienen cuatro bandas de colores, aunque algu
 Después de que Antonio nos explicara todo esto, nos dio una resistencia a cada uno para que calculáramos su valor y después comprobáramos si cumplía con su tolerancia.
 La resistencia que me tocó tenía las siguientes bandas de colores: *`ROJO - ROJO - MARRÓN - DORADO`*
 Para averiguar su valor tenemos que utilizar la tabla de colores. La primera banda es roja y corresponde al número 2. La segunda también es roja, por lo que representa otro 2. La tercera es marrón, que indica que tenemos que multiplicar por 10. Por último, la cuarta banda es dorada y nos indica que la tolerancia es del ±5%.
+
 Por lo tanto, el valor de la resistencia debería ser de 220 Ω.
+
 Después de calcularlo, utilicé el polímetro para medirla y el resultado fue de 218 Ω. Para saber si ese resultado es correcto, tenemos que calcular cuánto es el 5% de 220. La operación que hay que hacer es la siguiente:
-5% de X = (X × 5) / 100
+
+*5% de X = (X × 5) / 100*
+
 Aplicándolo a mi resistencia:
-(220 × 5) / 100 = 11 Ω
+
+`(220 × 5) / 100 = 11 Ω`
+
 Esto quiere decir que la resistencia puede tener una diferencia de hasta 11 ohmios respecto a su valor inicial, tanto por arriba como por abajo. Por eso, el valor mínimo que podría tener sería de 209 Ω y el máximo de 231 Ω.
 Como al medirla obtuve 218 Ω, podemos ver que está dentro de esos valores. Por tanto, la resistencia funciona correctamente y cumple con su tolerancia del 5%.
-Cuando representamos un circuito eléctrico en papel o en un programa de ordenador, cada componente tiene un símbolo para poder reconocerlo. Las resistencias fijas también tienen sus propios símbolos, que podemos ver en la siguiente imagen:
-(Aquí irían las imágenes de los símbolos)
+Cuando representamos un circuito eléctrico en papel o en un programa de ordenador, cada componente tiene un símbolo para poder reconocerlo. 
 Hay diferentes tipos de resistencias fijas. Se pueden clasificar dependiendo del material con el que están fabricadas o de su forma y manera de colocarse.
 
 Según el material con el que están fabricadas:
