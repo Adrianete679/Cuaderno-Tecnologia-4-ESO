@@ -119,6 +119,10 @@ A continuación podemos observar una imagen de una resistencia NTC y su símbolo
 
 Adrián Ordóñez Hernández-Dominio Público
 
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/d9dcfd41-6a5b-4690-b00a-063d722e4832" />
+
+Tolopito-Dominio Público
+
 Podemos encontrar diferentes modelos de resistencias NTC, que se clasifican principalmente según su forma y el uso que tienen:
 
 - Según su forma y encapsulado: Pueden tener forma de disco, de pequeña perla recubierta de vidrio, ser de montaje superficial o estar protegidas dentro de una cubierta metálica o de plástico. También existen modelos que llevan un terminal con forma de ojal.
