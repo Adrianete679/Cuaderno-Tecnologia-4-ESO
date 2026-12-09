@@ -87,6 +87,7 @@ Las resistencias fijas se utilizan para muchas cosas dentro de la electrónica. 
 La protección de componentes consiste en colocar una resistencia para reducir o controlar la corriente que pasa por un elemento. Así evitamos que le llegue demasiada corriente y pueda estropearse o dejar de funcionar.
 Por otro lado, los divisores de tensión se consiguen conectando varias resistencias en serie. Su función es conseguir una tensión más pequeña a partir de otra mayor. Esto es útil cuando tenemos un componente que necesita menos voltaje del que proporciona la fuente de alimentación.
 ## Resistencias Variables (potenciómetros, NTC, PTC y LDR).
+Las resistencias variables, como su propio nombre indica, son componentes electrónicos cuyo valor de resistencia se puede modificar. Dependiendo del tipo que sean, pueden cambiar su resistencia de distintas maneras, ya sea manualmente o por algún factor externo. Existen varios tipos y cada uno funciona de una forma diferente. A continuación, veremos cuáles son:
 ### Potenciómetro
 
 ### NTC
@@ -94,7 +95,7 @@ Por otro lado, los divisores de tensión se consiguen conectando varias resisten
 ### PTC
 
 ### LDR
-Hemos hecho una medición de un LDR tanto en la ventana, donde hay luz ambiental y en  una esquina de la clase donde no hay tanta luz y es mas oscuro. Las mediciones han sido: 890Ω en la ventana con luz ambiental; y 6730Ω en la esquina de la clase que es más oscura.
+Hemos hecho una medición de un LDR tanto en la ventana, donde hay luz ambiental y en  una esquina de la clase donde no hay tanta luz y es mas oscuro. Las mediciones han sido: 890Ω en la ventana; y 6730Ω en la esquina de la clase que es más oscura.
 ## Condensadores
 
 
