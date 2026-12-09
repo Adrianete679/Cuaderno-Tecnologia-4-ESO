@@ -142,7 +142,38 @@ Las resistencias NTC tienen aplicaciones en muchos aparatos que utilizamos habit
 - Medicina e industria: También aparecen en termómetros digitales y en algunos circuitos industriales, donde sirven para controlar la temperatura y compensar sus cambios.
 
 ### PTC
+Las resistencias PTC son otro tipo de resistencia variable que cambia su valor dependiendo de la temperatura. A diferencia de las NTC, estas aumentan su resistencia cuando la temperatura sube. Su función más importante es proteger los circuitos eléctricos, ya que cuando detectan demasiado calor o una corriente excesiva, aumentan mucho su resistencia y reducen el paso de electricidad. Por eso, algunos modelos funcionan de forma parecida a un fusible que puede volver a funcionar después de enfriarse.
+Su funcionamiento es justo el contrario al de las resistencias NTC. Cuando están frías, dejan pasar la corriente con bastante facilidad porque tienen poca resistencia. Sin embargo, cuando se calientan, su resistencia aumenta y dificulta cada vez más el paso de la corriente.
 
+Dependiendo del material con el que estén fabricadas, podemos encontrar distintos tipos:
+
+- Poliméricas: Están fabricadas con un tipo de plástico que contiene pequeñas partículas de carbono. Cuando están frías, estas partículas están en contacto y permiten que pase la electricidad. Al calentarse, el plástico se expande y las partículas se separan, haciendo que aumente mucho la resistencia. Cuando vuelve a enfriarse, puede recuperar su funcionamiento normal.
+
+- Cerámicas (titanato de bario): Están hechas de un material cerámico que cambia sus propiedades eléctricas al alcanzar una temperatura determinada, llamada temperatura de Curie. Cuando llegan a esa temperatura, su resistencia aumenta de forma muy brusca y limita el paso de la corriente.
+
+- Lineales: Están fabricadas con materiales semiconductores, como el silicio. En este caso, la resistencia aumenta de una forma más progresiva según va subiendo la temperatura, en lugar de producirse un cambio tan repentino.
+
+Aquí podemos ver una fotografía de una resistencia PTC y su símbolo eléctrico, que es el que se utiliza para representarla en los esquemas:
+
+<img width="100" height="400" alt="image" src="https://github.com/user-attachments/assets/46854fd6-116a-4ee2-ba01-b4466d8a40b4" />
+
+(Tiene la misma forma  que la NTC)
+
+Adrián Ordóñez Hernández-Dominio Público
+
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/4acbf4df-a6f7-4d58-922d-2bdc5729fd51" />
+
+Tolopito-Dominio Público
+
+Como ya hemos explicado los diferentes tipos según su fabricación y funcionamiento, vamos a ver algunas de las aplicaciones más habituales de estas resistencias:
+
+- Fusibles rearmables: Se utilizan para proteger puertos USB, placas electrónicas como Arduino o ESP32 y baterías. Si se produce un cortocircuito o pasa demasiada corriente, la resistencia aumenta y reduce el paso de electricidad para evitar daños. Cuando se enfría, puede volver a funcionar normalmente.
+
+- Protección de motores: Ayudan a evitar problemas cuando los motores se calientan demasiado o trabajan en condiciones que pueden dañarlos.
+
+- Calefactores autorregulables: Se utilizan en algunos sistemas de calefacción que regulan por sí mismos su temperatura, evitando que se calienten más de lo necesario.
+
+- Medición de temperatura: Algunos modelos también sirven como sensores para detectar cambios de temperatura en diferentes aparatos y circuitos.
 
 ### LDR
 Una LDR, también llamada fotorresistencia, es un componente electrónico que cambia su resistencia dependiendo de la cantidad de luz que recibe. Su funcionamiento es bastante sencillo: cuando recibe mucha luz, su resistencia baja, mientras que cuando hay poca luz o está en un sitio oscuro, su resistencia aumenta.
