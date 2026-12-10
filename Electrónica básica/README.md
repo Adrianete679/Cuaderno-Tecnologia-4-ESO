@@ -268,9 +268,36 @@ Como podemos observar, los tiempos obtenidos son bastante parecidos entre sí, p
 Justo debajo podemos ver un vídeo de la práctica, donde se aprecia cómo el LED blanco se va apagando mientras el condensador pierde la carga que tenía almacenada.
 
 
-## Diodos
+## Diodos(Normal, Zener y LED)
+### Diodo Normal
+Un diodo es un componente electrónico semiconductor que tiene dos terminales y cuya función principal es permitir que la corriente eléctrica pase solamente en un sentido. Se podría decir que funciona como una especie de puerta que deja pasar la electricidad en una dirección, pero que impide que circule en la contraria.
 
-## LED
+A diferencia de algunos componentes que hemos visto anteriormente, el diodo sí tiene polaridad, por lo que es importante conectarlo correctamente. Tiene dos patillas:
+
+- Ánodo: Es el terminal positivo, por donde entra la corriente eléctrica.
+
+- Cátodo: Es el terminal negativo, por donde sale la corriente.
+
+Podemos reconocer fácilmente el cátodo porque normalmente tiene una pequeña franja pintada en uno de sus extremos, que suele ser de color gris o plateado.
+
+Su funcionamiento interno se basa en un material semiconductor, normalmente silicio, que está dividido en dos zonas diferentes. Una de ellas es de tipo P, que tiene falta de electrones y presencia de huecos, y la otra es de tipo N, que tiene un exceso de electrones. La unión de estas dos partes recibe el nombre de unión PN.
+
+Cuando conectamos el positivo de la pila al ánodo y el negativo al cátodo, el diodo está en polarización directa. En esta situación, la barrera interna se hace más pequeña y permite que la corriente eléctrica pase con facilidad.
+En cambio, si conectamos el diodo al revés, es decir, el positivo al cátodo y el negativo al ánodo, se encuentra en polarización inversa. En este caso, la barrera interna aumenta de tamaño y bloquea prácticamente el paso de la corriente eléctrica.
+
+A continuación podemos ver una imagen de un diodo real y su símbolo eléctrico, que es el que se utiliza para representarlo en los esquemas de los circuitos:
+
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/774dced2-4d1f-4638-bff0-e6a1e36c9c17" />
+
+Tecnoteca-Dominio Público
+
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/2d1d5e97-9b61-4274-8207-f14bf8d1c6c4" />
+
+Lorenzo Manuel Latorre Martínez-Dominio Público
+
+### Diodo Zener
+
+### LED
 EL profesor nos puso un reto/actividad, que consistía en calcular el voltaje de la fuente de alimentación necesario para poder hacer funcionar un Diodo LED. A cada uno le dio un LED distinto, a mí me tocó el LED amarillo, cuyo voltaje es de 2V y su intensidad se 0,015 mA(miliamperios), lo equivalente a 15 A(amperios). Este LED está conectado a una resistencia de 220 ohmios con una tolerancia de ±5%.
 
 El cálculo para resolver esta actividad es el siguiente:
