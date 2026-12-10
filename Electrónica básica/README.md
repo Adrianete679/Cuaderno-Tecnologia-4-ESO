@@ -315,7 +315,13 @@ Cuando deja de recibir corriente: El campo magnético desaparece y un muelle hac
 
 Debajo podemos ver una fotografía de un relé y su correspondiente símbolo eléctrico, que es el que se utiliza para representarlo en los circuitos:
 
-(Aquí irían las imágenes)
+<img width="300" height="350" alt="image" src="https://github.com/user-attachments/assets/f716a851-3e46-44e9-9c65-20f66136aa1b" />
+
+Adrián Ordóñez Hernández
+
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/687b3e5d-062c-4d3c-90e1-6ea3b47ae227" />
+
+Lorenzo Manuel Latorre Martínez-Dominio Público
 
 Existen distintos modelos de relés, dependiendo de cómo funcionan y de los materiales que utilizan. Los principales son los siguientes:
 
