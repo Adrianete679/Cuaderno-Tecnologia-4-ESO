@@ -289,5 +289,104 @@ Un transistor es un
 
 Código BC239;C8945. Con una ganancia de 845. Su distribución es NPN(No penetra) con colectorC emisorE baseB
 ## Relés
+Los relés son interruptores electromecánicos que funcionan mediante electricidad. Su principal función es poder controlar circuitos que necesitan bastante potencia, como una bombilla de 230 V o un motor, utilizando una señal eléctrica mucho más pequeña, por ejemplo de 5, 6 o 9 V. Una de sus características más importantes es que el circuito que activa el relé y el circuito que controla están separados eléctricamente, por lo que ambos pueden funcionar de manera independiente.
+
+Un relé convencional funciona mediante el electromagnetismo y está formado principalmente por dos partes:
+
+Circuito de control (bobina electromagnética): Está formado por un hilo de cobre enrollado alrededor de un núcleo metálico. Cuando hacemos pasar corriente por él, se convierte en un electroimán y crea un campo magnético.
+
+Circuito de potencia (contactos mecánicos): Está compuesto por unas pequeñas piezas metálicas conductoras que se mueven cuando se activa el electroimán. Normalmente tiene tres terminales principales:
+
+Común (COM): Es el contacto que cambia de posición dependiendo de si el relé está activado o no.
+
+Normalmente cerrado (NC): Está conectado al COM cuando el relé se encuentra apagado o en reposo.
+
+Normalmente abierto (NA): Está separado del COM cuando el relé está en reposo y se conecta a él cuando se activa.
+
+Funcionamiento de un relé
+
+Su funcionamiento se puede dividir en tres partes:
+
+Cuando está en reposo: La bobina no recibe corriente y el electroimán no funciona. En esta situación, el contacto COM está unido al NC, mientras que el NA permanece separado.
+
+Cuando se activa: Al llegar corriente a la bobina, esta crea un campo magnético que atrae una pieza metálica de su interior. Se suele escuchar un pequeño clic y los contactos cambian de posición. El COM deja de estar conectado al NC y pasa a unirse al NA, permitiendo que funcione el circuito conectado a este último.
+
+Cuando deja de recibir corriente: El campo magnético desaparece y un muelle hace que las piezas vuelvan a su posición inicial. De esta forma, el COM vuelve a conectarse con el NC y el NA queda separado otra vez.
+
+Debajo podemos ver una fotografía de un relé y su correspondiente símbolo eléctrico, que es el que se utiliza para representarlo en los circuitos:
+
+(Aquí irían las imágenes)
+
+Existen distintos modelos de relés, dependiendo de cómo funcionan y de los materiales que utilizan. Los principales son los siguientes:
+
+Relé estándar: Es el modelo más común, normalmente tiene una carcasa de color azul o negro y funciona mediante una bobina y unos contactos metálicos que se mueven al activarse. Suele ser económico, puede trabajar con corriente continua o alterna y ofrece un buen aislamiento entre los circuitos. Su principal inconveniente es que, al tener piezas móviles, estas pueden desgastarse con el uso. Dentro de este tipo podemos encontrar relés de 5 y de 8 patillas. Los de 5 tienen una bobina y un único interruptor conmutador, mientras que los de 8 cuentan con dos interruptores conmutadores independientes.
+
+Relé de estado sólido: A diferencia del anterior, no tiene bobina ni piezas mecánicas que se muevan, ya que funciona mediante componentes electrónicos semiconductores. No produce ningún ruido al cambiar de estado, tiene una vida útil mayor y puede realizar cambios muy rápidos. Sin embargo, suele ser más caro y puede necesitar disipar bastante calor.
+
+Relé Reed: Es un modelo pequeño y rápido. En su interior tiene dos láminas metálicas flexibles dentro de una pequeña cápsula de vidrio que puede contener gas inerte o estar al vacío. Alrededor lleva una bobina que genera el campo magnético necesario para juntar las láminas. Se utiliza principalmente en sensores e instrumentos electrónicos.
+
+Relé biestable: Este tipo tiene la particularidad de que solo necesita recibir un pequeño impulso eléctrico para cambiar de posición. Una vez que cambia, se mantiene en ese estado sin necesidad de seguir consumiendo energía. Para volver a cambiar de posición necesita recibir otro impulso. Es especialmente útil en aparatos que funcionan con baterías, ya que permite ahorrar energía.
+
+Aplicaciones de los relés
+
+Los relés se utilizan en muchos aparatos y sistemas eléctricos. Algunas de sus aplicaciones más habituales son:
+
+Domótica y automatización del hogar: Permiten encender y apagar las luces, controlar persianas eléctricas, activar la calefacción y manejar otros dispositivos de la casa, incluso desde el móvil.
+
+Automoción: Los coches utilizan bastantes relés para controlar elementos que necesitan mucha corriente, como los ventiladores o las luces. De esta manera, se pueden manejar desde interruptores pequeños del salpicadero sin que tenga que pasar tanta corriente por ellos.
+
+Protección y seguridad industrial: Se utilizan para controlar y desconectar máquinas de gran potencia, además de mantener separados los circuitos de control de aquellos que trabajan con tensiones más elevadas.
+
+Circuito de ejemplo con un relé
+
+El objetivo de este circuito es conseguir que un motor gire en un sentido o en otro dependiendo de la cantidad de luz que recibe una LDR. Como ya hemos visto anteriormente, este componente cambia su resistencia según la iluminación que tenga alrededor.
+En este montaje podemos diferenciar dos partes. Por un lado, tenemos el circuito de control, que utiliza la LDR y otros componentes para activar o desactivar la bobina del relé. Por otro lado, está el circuito de potencia, que utiliza los contactos del relé para cambiar la polaridad que llega al motor y conseguir que gire en diferentes sentidos.
+
 <img width="1512" height="435" alt="image" src="https://github.com/user-attachments/assets/c7d2b9c1-fd34-41ed-825b-1635a86bd3ef" />
+
+Adrián Ordóñez Hernández
+
+Primero voy a explicar para qué sirve cada componente y después veremos cómo funciona todo el circuito en conjunto.
+
+Función de cada componente:
+
+- Pila de 6 V: Proporciona la energía necesaria para alimentar el circuito de control y permitir que pueda activarse la bobina del relé.
+
+- LDR: Es la encargada de detectar la luz que hay en el ambiente. Su resistencia cambia dependiendo de la iluminación: cuanta más luz recibe, menor es su resistencia, y cuanto más oscuro está, mayor resistencia tiene.
+
+- Potenciómetro o resistencia equivalente: Trabaja junto con la LDR formando un divisor de tensión. Sirve para ajustar el nivel de luz necesario para que se active el circuito. En nuestro caso utilizamos una resistencia equivalente en lugar de un potenciómetro.
+
+- Resistencia de 2,2 kΩ: Limita la corriente que llega a la base del transistor para evitar que reciba demasiada y pueda dañarse.
+
+- Transistor NPN: Funciona como un interruptor electrónico. Cuando recibe suficiente corriente en su base, permite que pase corriente entre el colector y el emisor, haciendo que se active la bobina del relé.
+
+- Diodo: Protege al transistor de los picos de tensión que puede producir la bobina del relé cuando deja de recibir corriente. De esta manera, evita que el transistor se estropee.
+
+- Bobina del relé: Es la parte que funciona como un electroimán. Cuando recibe corriente, crea un campo magnético que hace cambiar de posición los contactos del relé.
+
+- Contactos del relé: Son los encargados de abrir y cerrar las conexiones dependiendo de si la bobina está activada o no. En este circuito permiten cambiar la polaridad que recibe el motor y, por tanto, su sentido de giro.
+
+- Fuente de alimentación conectada a los comunes del relé: Proporciona la energía eléctrica que necesita el motor para funcionar. Esta alimentación pertenece al circuito de potencia.
+
+- Motor: Es el componente que transforma la energía eléctrica en movimiento. Dependiendo de cómo estén conectados sus polos positivo y negativo, puede girar en un sentido o en el contrario.
+
+Funcionamiento completo del circuito:
+
+1. Primero, la pila de 6 V alimenta el circuito de control. Esta proporciona la tensión necesaria para que funcionen los componentes y pueda activarse la bobina del relé cuando se cumplan las condiciones necesarias.
+
+2. La LDR y el potenciómetro o resistencia equivalente forman un divisor de tensión. Dependiendo de la cantidad de luz que recibe la LDR y del valor de la otra resistencia, cambia la tensión que aparece en el punto que comparten. De esta manera, podemos controlar cuándo se activa el transistor.
+
+3. La señal de tensión llega a la base del transistor a través de la resistencia de 2,2 kΩ. Esta resistencia limita la corriente que recibe el transistor. Cuando la tensión es suficiente, el transistor comienza a conducir.
+
+4. Al activarse el transistor NPN, permite el paso de corriente entre el colector y el emisor. Gracias a esto, la corriente puede circular por la bobina del relé y hacer que se active.
+
+5. Cuando la bobina recibe corriente, crea un campo magnético que atrae la pieza metálica de su interior y cambia la posición de los contactos. El relé pasa de estar en reposo a estar activado, por lo que las conexiones cambian de NC a NA.
+
+Para conseguir que el motor pueda girar en los dos sentidos, los dos conmutadores del relé están conectados de una forma especial. En el primero, el positivo del motor está conectado al NC y el negativo al NA. En el segundo, las conexiones están al contrario: el positivo está en el NA y el negativo en el NC. Así, cuando los contactos cambian de posición, también se invierte la polaridad que recibe el motor.
+
+6. Al cambiar la polaridad, el motor modifica su sentido de giro. De esta forma, dependiendo de la cantidad de luz que reciba la LDR, podemos conseguir que el motor gire en una dirección o en la contraria.
+
+7. Por último, cuando cambia la iluminación y el transistor deja de conducir, la bobina del relé se desactiva. Los contactos vuelven a su posición inicial y el motor cambia otra vez de sentido de giro. Durante este proceso, el diodo absorbe el pico de tensión que produce la bobina al apagarse, protegiendo al transistor para evitar que se dañe.
+
+Con este montaje podemos comprobar cómo un cambio de luz detectado por una LDR puede controlar un motor utilizando un transistor y un relé, sin necesidad de accionar ningún interruptor manualmente.
 
