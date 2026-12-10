@@ -215,7 +215,57 @@ Existen diferentes tipos de LDR, que podemos clasificar dependiendo de sus carac
 - Según su tamaño y resistencia: Podemos encontrar distintos tamaños y modelos, cada uno con unos valores de resistencia diferentes dependiendo del uso que se les vaya a dar.
 
 ## Condensadores
+Un condensador es un componente electrónico que sirve para almacenar energía eléctrica durante un tiempo y después poder liberarla. Tiene dos terminales y podemos encontrar dos tipos dependiendo de si tienen polaridad o no. Los que tienen polaridad deben conectarse respetando cuál es el positivo y cuál el negativo, ya que si los conectamos al revés podemos dañarlos. En cambio, los que no tienen polaridad se pueden colocar en cualquier sentido.
+Por dentro están formados por dos partes metálicas que almacenan las cargas eléctricas y que están separadas por un material aislante, como puede ser el papel o la cerámica. Cuando conectamos el condensador a una fuente de alimentación, las cargas eléctricas se van acumulando en sus placas y se almacena energía en un campo eléctrico.
+A diferencia de una batería, el condensador no guarda la energía mediante procesos químicos, sino de forma electrostática. Esto permite que pueda cargarse y descargarse bastante rápido. Su capacidad de almacenamiento se mide en faradios (F), aunque normalmente se utilizan unidades más pequeñas, como los microfaradios (µF) o los milifaradios (mF).
 
+A continuación podemos ver una imagen de un condensador y los símbolos eléctricos que se utilizan para representarlo en los circuitos:
+
+<img width="250" height="400" alt="image" src="https://github.com/user-attachments/assets/859f4bac-118b-4d32-812d-079f4e98b461" />
+
+Adrián Ordóñez Hernández-Dominio Público
+
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/57a35853-19c8-49f1-98b6-56f9a196a35d" />
+
+Lorenzo Manuel Latorre Martínez-Dominio Público
+
+Y aquí podemos ver el montaje realizado:
+
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/f76bcbaf-23a5-4a2b-98e6-eb13551c7d74" />
+
+Adrián Ordóñez Hernández-Dominio Público
+
+Podemos encontrar diferentes clases de condensadores, aunque los más habituales son estos:
+
+- Electrolíticos: Tienen normalmente una forma cilíndrica y sí tienen polaridad, por lo que hay que tener cuidado al conectarlos. Su capacidad suele ser bastante alta y se utilizan principalmente para almacenar energía y estabilizar el voltaje en las fuentes de alimentación.
+
+- Cerámicos: Suelen tener forma de pequeña lenteja y no tienen polaridad. Generalmente tienen menos capacidad que los electrolíticos y se utilizan para eliminar interferencias eléctricas y señales de alta frecuencia.
+
+- De película plástica o poliéster: Normalmente tienen forma de pequeña caja rectangular y tampoco tienen polaridad. Son bastante precisos y estables, por lo que se utilizan sobre todo en equipos de sonido y circuitos que necesitan controlar tiempos.
+
+Los condensadores tienen diferentes aplicaciones dentro de la electrónica. Algunas de las más importantes son:
+
+- Estabilizar el voltaje: Ayudan a evitar las subidas y bajadas de tensión, haciendo que la alimentación de un circuito sea más estable.
+
+- Eliminar el ruido eléctrico: Sirven para reducir pequeñas interferencias y cambios bruscos de tensión que podrían afectar a otros componentes.
+
+- Proporcionar energía rápidamente: Pueden ir almacenando energía poco a poco para después liberarla en muy poco tiempo, cuando algún componente necesita recibir bastante energía de golpe.
+
+- Controlar tiempos y retardos: Si conectamos un condensador junto con una resistencia, podemos controlar el tiempo que tarda en cargarse y descargarse. Esto permite crear temporizadores y circuitos como un semáforo con luces que se encienden y apagan automáticamente.
+
+Realizamos una práctica para comprobar cómo se descarga un condensador y cuánto tiempo tarda en apagarse un LED. Para ello, primero cargamos el condensador utilizando una fuente de alimentación de 5 V. Después, utilizamos la energía que había almacenado para mantener encendido un LED blanco, conectado junto con una resistencia de 10 kΩ.
+
+El objetivo era medir cuánto tiempo permanecía encendido el LED hasta apagarse por completo, mientras el condensador iba perdiendo la energía acumulada. Para comprobarlo, realizamos cinco mediciones diferentes y después calculamos la media de todas ellas.
+
+Mediciones del tiempo de apagado del LED:
+
+11,42 s - 11,40 s - 11,45 s - 11,38 s - 11,48 s = 11,43s
+
+Media total: 11,43 segundos.
+
+Como podemos observar, los tiempos obtenidos son bastante parecidos entre sí, por lo que las mediciones han sido bastante constantes. También pudimos comprobar que el LED no se apaga de golpe, sino que va perdiendo luminosidad poco a poco hasta dejar de iluminarse. Esto ocurre porque el condensador se va descargando progresivamente y cada vez proporciona menos energía al circuito.
+
+Justo debajo podemos ver un vídeo de la práctica, donde se aprecia cómo el LED blanco se va apagando mientras el condensador pierde la carga que tenía almacenada.
 
 
 ## Diodos
