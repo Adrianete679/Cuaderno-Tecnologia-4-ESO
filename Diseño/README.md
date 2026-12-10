@@ -35,7 +35,7 @@ Mi idea principal era colgar/atornillar el mapa en el lugar donde se proyectan l
 | El mapa estaría colocado en una zona alta, por lo que sería más difícil que alguien lo tocase o dañase. | Si algún componente se rompe, sería bastante complicado acceder al mapa para poder cambiarlo o arreglarlo. |
 | Se podría dejar el mapa bien sujeto para evitar que se mueva o se caiga. | Si se atornilla a la pared, se podría dañar la estructura del edificio y, si se cuelga, se podrían romper las cuerdas o hacer que se hunda el techo. |
 
-## Idea secundaria. HACER UNA TABLA CON LAS COSASPOSITIVAS Y LAS COSAS NEGATIVAS
+## Idea secundaria.
 Mi idea secundaria era atornillar un tablón a la pared de detrás del ascensor, cuyo marco se acomode a la silueta del mapa. También había pensado en que tuviese un cristal de metacrilato, permitiendo ver el mapa con claridad sin que se pueda tocar ni que esté expuesto al aire lo que puede causar que se desgate. Y, obviamente que ese cristal tenga o bien un candado que se cierre con llave, o simplemente que esté encajado por si de casualidad hay que acceder al mapa para cambiar o arreglar algo. El punto malo que le veo es que en el lugar elegido hay un cuadro muy grande y para poder moverlo hacia arriba, habría que utilizar andamios lo que puede salir un poco caro, además de que si de casualidad pasa algo en la pared se podría dañar o le podría pasar algo al ascensor ya que está justo detrás.
 | `Cosas Positivas` | `Cosas Negativas` |
 | --- | --- |
