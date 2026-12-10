@@ -369,11 +369,61 @@ Los diodos tienen bastantes utilidades dentro de la electrónica. Algunas de las
 - Iluminación e indicadores: Los LED se utilizan en bombillas, pantallas y pequeños indicadores luminosos que nos muestran si un aparato está encendido o funcionando.
 
 ## Transistores
-Un transistor es un
+Los transistores son componentes electrónicos semiconductores que tienen tres patillas. Su función principal es actuar como interruptores controlados eléctricamente o amplificar una señal pequeña para conseguir otra mucho mayor.
+Están fabricados con cristal de silicio, al igual que los diodos, pero en este caso tienen tres zonas semiconductoras que se alternan entre sí. Dependiendo de cómo estén colocadas, pueden ser de tipo PNP o NPN, siendo estos últimos los más utilizados.
+
+Sus tres patillas son el Colector (C), la Base (B) y el Emisor (E). Cada una tiene una función diferente:
+
+- Colector (C): Es por donde entra la corriente principal.
+
+- Base (B): Es la parte que controla el funcionamiento del transistor. Cuando recibe una pequeña señal eléctrica, permite el paso de una corriente mucho mayor entre el colector y el emisor.
+
+- Emisor (E): Es por donde sale la corriente.
+
+A continuación podemos ver una imagen real de un transistor y su símbolo eléctrico:
 
 <img width="118" height="193" alt="image" src="https://github.com/user-attachments/assets/1a627221-254f-4679-b525-d99daf634b8a" />
 
-Código BC239;C8945. Con una ganancia de 845. Su distribución es NPN(No penetra) con colectorC emisorE baseB
+Adrián Ordóñez Hernández-Dominio Público
+
+<img width="628" height="746" alt="image" src="https://github.com/user-attachments/assets/1d266a34-3b4f-418d-841c-77a478b956f7" />
+
+Transistor NPN-Alejandro Reyes Delgado-Dominio Público
+
+<img width="640" height="711" alt="image" src="https://github.com/user-attachments/assets/cfa8b1f9-084a-42aa-b2f6-51556761f7bb" />
+
+Transistor PNP-Alejandro Reyes Delgado-Dominio Público
+
+Los transistores tienen principalmente dos funciones:
+
+- Interruptor electrónico: Permiten controlar una corriente grande utilizando una señal eléctrica mucho más pequeña.
+
+- Amplificador: Recogen una señal débil y consiguen aumentarla considerablemente, manteniendo su forma.
+
+Existen dos grandes familias de transistores, dentro de las cuales encontramos diferentes tipos:
+
+Transistores bipolares: Funcionan mediante una pequeña corriente que llega a la Base. Tienen las tres patillas que hemos explicado anteriormente: Colector, Base y Emisor.
+
+- NPN: Son los más comunes. Al recibir corriente en la Base, permiten el paso de una corriente mayor desde el Colector hasta el Emisor.
+
+- PNP: Funcionan de manera contraria. La Base se conecta a un voltaje más bajo y la corriente circula desde el Emisor hacia el Colector.
+
+Transistores de efecto de campo: Se controlan mediante voltaje y también tienen tres patillas, aunque sus nombres son diferentes: Puerta o Gate (G), Drenador (D) y Surtidor (S).
+
+- Canal N: Se activa aplicando un voltaje positivo a la Puerta.
+
+- Canal P: Se activa bajando el voltaje de la Puerta respecto al Surtidor.
+
+En mi caso, el transistor que me tocó tenía el código BC239; C8945. Al comprobarlo con el polímetro, pude ver que era de tipo NPN y que tenía una ganancia de 845. Su distribución es NPN y sus tres patillas corresponden al Colector (C), Emisor (E) y Base (B).
+
+Los transistores tienen muchas aplicaciones dentro de la electrónica. Algunas de las más importantes son:
+
+- Control de componentes desde microcontroladores: Por ejemplo, una placa Arduino puede utilizar un transistor para controlar bombas de agua o relés que necesitan 12 o 24 V, ya que la placa por sí sola no proporciona suficiente corriente.
+
+- Electrónica digital y procesadores: Los transistores están presentes en ordenadores y teléfonos móviles. Al funcionar como interruptores muy rápidos, permiten crear las puertas lógicas y las memorias de estos dispositivos.
+
+- Amplificación de sonido y radio: Se utilizan en equipos de música para aumentar señales de sonido que son muy pequeñas y conseguir que tengan suficiente potencia para hacer funcionar los altavoces.
+
 ## Relés
 Los relés son interruptores electromecánicos que funcionan mediante electricidad. Su principal función es poder controlar circuitos que necesitan bastante potencia, como una bombilla de 230 V o un motor, utilizando una señal eléctrica mucho más pequeña, por ejemplo de 5, 6 o 9 V. Una de sus características más importantes es que el circuito que activa el relé y el circuito que controla están separados eléctricamente, por lo que ambos pueden funcionar de manera independiente.
 
