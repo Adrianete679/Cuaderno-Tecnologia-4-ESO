@@ -296,9 +296,51 @@ Tecnoteca-Dominio Público
 Lorenzo Manuel Latorre Martínez-Dominio Público
 
 ### Diodo Zener
+El diodo Zener es un tipo de diodo especial que permite que la corriente pase en sentido contrario cuando alcanza un voltaje determinado, conocido como tensión Zener. A diferencia de un diodo normal, está preparado para soportar esta situación sin estropearse, siempre que se utilice correctamente y no se supere la corriente máxima permitida.
+Está fabricado con materiales semiconductores, normalmente silicio, igual que los diodos normales. Sin embargo, durante su fabricación se le añaden más impurezas para conseguir que pueda funcionar de esta manera especial.
+Cuando lo conectamos en el mismo sentido que un diodo normal, funciona prácticamente igual, dejando pasar la corriente en una dirección y bloqueándola en la otra. Pero su característica más importante aparece cuando lo conectamos al revés, es decir, en polarización inversa.
+En esta situación, si el voltaje que recibe es inferior a su tensión Zener, no deja pasar prácticamente corriente, igual que un diodo normal. Por ejemplo, si tenemos un Zener de 5,1 V y recibe solamente 3 V, no llegará a activarse.
+En cambio, cuando el voltaje supera los 5,1 V, se produce lo que conocemos como efecto Zener. El diodo empieza a conducir en sentido contrario y permite que pase la corriente, manteniendo aproximadamente una tensión de 5,1 V entre sus extremos. Esto sirve para evitar que otros componentes reciban un voltaje demasiado elevado y puedan dañarse. Para que funcione correctamente, debe utilizarse junto con una resistencia que limite la corriente.
+
+Debajo podemos ver una fotografía de un diodo Zener real y su símbolo eléctrico, que se utiliza para representarlo en los circuitos:
+
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/774dced2-4d1f-4638-bff0-e6a1e36c9c17" />
+
+(Tiene la misma forma que un diodo normal)
+
+Tecnoteca-Dominio Público
+
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/9107ad7e-c897-4f1c-a04d-ed89e3e7a844" />
+
+Shutterstock-Dominio Público
 
 ### LED
-EL profesor nos puso un reto/actividad, que consistía en calcular el voltaje de la fuente de alimentación necesario para poder hacer funcionar un Diodo LED. A cada uno le dio un LED distinto, a mí me tocó el LED amarillo, cuyo voltaje es de 2V y su intensidad se 0,015 mA(miliamperios), lo equivalente a 15 A(amperios). Este LED está conectado a una resistencia de 220 ohmios con una tolerancia de ±5%.
+Los diodos LED son un tipo de diodo que tiene la capacidad de producir luz cuando la corriente eléctrica pasa a través de él en el sentido correcto. Al igual que los diodos normales, tienen polaridad, por lo que debemos conectarlos correctamente para que funcionen.
+Podemos distinguir sus dos terminales por la longitud de sus patillas. La más larga corresponde al ánodo (positivo), mientras que la más corta es el cátodo (negativo). Si los conectamos al revés, la corriente no podrá pasar y el LED no se encenderá.
+Están fabricados con materiales semiconductores especiales, como el arseniuro de galio, el fosfuro de galio o el nitruro de galio e indio. Estos materiales se encuentran dentro de una pequeña cubierta de resina transparente o de diferentes colores que los protege.
+Su funcionamiento es parecido al de un diodo normal, pero tienen una diferencia importante. Cuando la electricidad atraviesa un diodo normal, parte de la energía se transforma en calor, mientras que en un LED se libera en forma de luz mediante la emisión de fotones. Además, el color que produce no depende de la cubierta exterior, sino del material semiconductor que tiene en su interior.
+Para evitar que se estropee por recibir demasiada corriente, es necesario conectar una resistencia en serie que limite la electricidad que pasa por él.
+
+Debajo podemos observar una imagen de un LED real y su símbolo eléctrico, que es el que utilizamos para representarlo en los circuitos:
+
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/696896f2-adbc-496e-b65b-5fa52bf42d3b" />
+
+Diotronic-Dominio Público
+
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/4c9f53ac-d43d-4615-96b6-56ccfc87f0fc" />
+
+Lorenzo Manuel Latorre Martínez-Dominio Público
+
+Ejercicio: Cálculo del voltaje de un LED
+
+Antonio nos propuso un ejercicio en el que teníamos que calcular qué voltaje necesitaba una fuente de alimentación para que funcionara correctamente un LED. Para resolverlo, teníamos que conocer el voltaje que necesita el LED, la intensidad que consume y el valor de la resistencia que tiene conectada para protegerlo.
+A cada alumno nos dio unos valores diferentes. En mi caso, los datos que me tocaron fueron los siguientes:
+
+- LED amarillo: Tiene un voltaje de funcionamiento de 2 V y una intensidad de 0,015 A, que equivale a 15 mA.
+
+- Resistencia: Tiene un valor de 220 Ω y una tolerancia del ±5%.
+
+Una vez que tenemos estos datos, debemos calcular qué voltaje tiene que proporcionar la fuente de alimentación para que el LED funcione correctamente.
 
 El cálculo para resolver esta actividad es el siguiente:
 
@@ -309,6 +351,23 @@ Si reemplazamos los valores, la operación quedaría tal que así:
 *220Ω=(Vfuente-2V)/0'015A*
 
 `220Ω=(Vfuente-2V)/0'015A ; 220Ω*0'015A+2V=Vfuente ; 5,3=Vfuente`
+
+Por lo tanto, el resultado que obtenemos es que la fuente de alimentación debe proporcionar 5,3 V para que el LED amarillo funcione correctamente con esa resistencia de 220 Ω.
+
+Hay que tener en cuenta que la resistencia tiene una tolerancia del ±5%, por lo que su valor real puede variar ligeramente respecto a los 220 Ω indicados.
+
+Aplicaciones de los diodos
+
+Los diodos tienen bastantes utilidades dentro de la electrónica. Algunas de las más importantes son:
+
+- Transformar corriente alterna en continua: Se utilizan en las fuentes de alimentación para convertir la corriente alterna en corriente continua.
+
+- Proteger circuitos y componentes: Ayudan a evitar problemas cuando se conectan componentes con la polaridad incorrecta y protegen frente a algunos picos de tensión, como los que pueden producir los motores o los relés.
+
+- Controlar y estabilizar voltajes: Algunos diodos, como los Zener, permiten mantener una tensión determinada para evitar cambios que puedan afectar a otros componentes.
+
+- Iluminación e indicadores: Los LED se utilizan en bombillas, pantallas y pequeños indicadores luminosos que nos muestran si un aparato está encendido o funcionando.
+
 ## Transistores
 Un transistor es un
 
