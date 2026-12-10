@@ -346,6 +346,10 @@ En este montaje podemos diferenciar dos partes. Por un lado, tenemos el circuito
 
 Adrián Ordóñez Hernández
 
+<img width="674" height="390" alt="image" src="https://github.com/user-attachments/assets/fee336f7-a212-48df-b503-ffc982f7574f" />
+
+Antonio Pancorbo Muñoz-Dominio Público
+
 Primero voy a explicar para qué sirve cada componente y después veremos cómo funciona todo el circuito en conjunto.
 
 Función de cada componente:
