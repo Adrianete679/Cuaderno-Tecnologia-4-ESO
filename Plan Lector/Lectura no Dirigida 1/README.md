@@ -6,6 +6,16 @@ Es una rama de la electrónica que trabaja con señales discretas, señales que 
 Al contrario de la electrónica analógica, que trabaja con señales continuas, la electrónica digital trabaja con el sistema binario para poder representar y manipular datos.
 ### 3. ¿Qué ventajas nos ofrece la electrónica digital?
 
+- Uso del sistema binario.
+
+- Mayor resistencia al ruido.
+
+- Capacidad de almacenamiento y procesamiento de datos.
+
+- Facilidad de programación y automatización.
+
+- Integración en circuitos complejos.
+
 ### 4. ¿Por qué no le afecta el ruido eléctrico? ¿Puede originar ruido eléctrico? ¿Qué problemas origina esto?
 
 ### 5. Pensando en nuestro día a día, ¿dónde crees que se estás usando la electrónica digital?
